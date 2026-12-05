@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-05T02:55:44.276Z",
+  "maj": "2026-12-05T18:05:14.337Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -652,6 +652,12 @@
       "avatar": "https://yt3.ggpht.com/DuHLVn8Z_hT5tzZE2mX0ERZnDYuOg0u7TEtnAcr_1HjA7V73EYM9qbDJChTaRytMxJkIiimb=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "XQ8hzmtwcYs",
+          "titre": "Noel | jingle bell | Mei Twerk Class",
+          "date": "2026-12-05T05:58:03Z",
+          "miniature": "https://i.ytimg.com/vi/XQ8hzmtwcYs/hqdefault.jpg"
+        },
+        {
           "id": "0Ag9dbKvwmc",
           "titre": "Jingle Bells | Mei Twerk Class",
           "date": "2026-12-03T04:13:25Z",
@@ -716,12 +722,6 @@
           "titre": "Mei Twerk Class",
           "date": "2026-11-12T07:22:43Z",
           "miniature": "https://i.ytimg.com/vi/X7c5FUBq-Qo/hqdefault.jpg"
-        },
-        {
-          "id": "jsoDxEe-2Us",
-          "titre": "TroyBoi - KinjaBang | Mei Twerk Class | Ver 2",
-          "date": "2026-11-06T17:08:08Z",
-          "miniature": "https://i.ytimg.com/vi/jsoDxEe-2Us/hqdefault.jpg"
         }
       ]
     },
@@ -1732,6 +1732,12 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "P8SI4ovRybs",
+          "titre": "Konpa connection with the Kompa King 🥰👑 #kompa #konpa",
+          "date": "2026-12-05T14:25:15Z",
+          "miniature": "https://i.ytimg.com/vi/P8SI4ovRybs/hqdefault.jpg"
+        },
+        {
           "id": "LIYAFYBz-7Q",
           "titre": "Kompa Dance Compilation with Claudel and Rose 🇭🇹 @Claudelkompaking #kompa #konpa",
           "date": "2026-12-05T00:02:56Z",
@@ -1796,12 +1802,6 @@
           "titre": "Waistline movements in Kompa dance has so many great benefits 💃🏾❤️",
           "date": "2026-08-22T20:26:54Z",
           "miniature": "https://i.ytimg.com/vi/_97rL5Qug3w/hqdefault.jpg"
-        },
-        {
-          "id": "bEg3ULtMhUM",
-          "titre": "This is what growth looks like, keep showing up! #konpa #kompa #konpadancejourney #Claudel",
-          "date": "2026-08-17T21:37:02Z",
-          "miniature": "https://i.ytimg.com/vi/bEg3ULtMhUM/hqdefault.jpg"
         }
       ]
     },
