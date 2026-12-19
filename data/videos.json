@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-19T15:01:18.350Z",
+  "maj": "2026-12-19T23:54:18.025Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -811,6 +811,12 @@
       "chaineUrl": "https://www.youtube.com/@lexypanterratv",
       "avatar": "https://yt3.ggpht.com/BN8Q1pGcms_oUZUpBQcjoaBFVnsl6v6nElePEmgkvVtID9g5qnIQqqnnEOtNBNzrnQR5kVsm1bE=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "_-fkQ858OdI",
+          "titre": "TWERKOUT CLASS AND SHOPPING !",
+          "date": "2026-12-19T20:12:18Z",
+          "miniature": "https://i.ytimg.com/vi/_-fkQ858OdI/hqdefault.jpg"
+        },
         {
           "id": "3q0gEP21ua4",
           "titre": "$500 GIVEAWAY⭐️💰💰👯‍♀️ @suno  Volume 1 “ let’s get to twerk” #sunopartner #sunospark",
@@ -2549,7 +2555,7 @@
       "chaineId": "UCFMV_BbD2Bk6SFR7H0NenBQ",
       "chaineNom": "Kasia Jukowska",
       "chaineUrl": "https://www.youtube.com/@kasiajukowska",
-      "avatar": "https://yt3.ggpht.com/78My8KZqCnd5Wku1ZPb2QXo62HRrtENCv4uJo8n-Qsjkrii7KgCEAe1gMNSFjLw6VtBYCX_86zk=s240-c-k-c0x00ffffff-no-rj",
+      "avatar": "https://yt3.ggpht.com/K41q6t1ji1kvsmJEVU-S2vkqKNQEgbbklXgeUVTh10j939zX-2LiRx4BhlF4auMM7g4J7iVp=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
           "id": "MffxcoAb09Q",
@@ -2872,6 +2878,60 @@
           "miniature": "https://i.ytimg.com/vi/04l_NB1Jwgk/hqdefault.jpg"
         },
         {
+          "id": "7JbL1Ysl7kY",
+          "titre": "DJ Arafat - Petit Nouchi | Glori Coupé-Décalé / AfroDance Choreography",
+          "date": "2026-12-19T23:03:18Z",
+          "miniature": "https://i.ytimg.com/vi/7JbL1Ysl7kY/hqdefault.jpg"
+        },
+        {
+          "id": "Psg1qHmYnIU",
+          "titre": "Ajebo Hustlers feat. Omah Lay - Pronto | Prince Abimah & CueGoCrazy AfroDance Choreography",
+          "date": "2026-12-19T22:57:32Z",
+          "miniature": "https://i.ytimg.com/vi/Psg1qHmYnIU/hqdefault.jpg"
+        },
+        {
+          "id": "1o-PgfXwRMg",
+          "titre": "Stonebwoy (feat. King Jerry) - Chilling Cooling | Joshua Agyapong AJ Azonto / AfroDance Choreography",
+          "date": "2026-12-19T22:46:26Z",
+          "miniature": "https://i.ytimg.com/vi/1o-PgfXwRMg/hqdefault.jpg"
+        },
+        {
+          "id": "xABEQKkYsBg",
+          "titre": "Emilio La Casse & DJ Bookson - Mabolongo | Laetetia Kim Motokwa Ndombolo / AfroDance Choreography",
+          "date": "2026-12-19T22:29:22Z",
+          "miniature": "https://i.ytimg.com/vi/xABEQKkYsBg/hqdefault.jpg"
+        },
+        {
+          "id": "5JtipBXg9dI",
+          "titre": "DJ Big Vado - BELA | Topazioo AfroHouse / Kuduro Choreography",
+          "date": "2026-12-19T22:26:00Z",
+          "miniature": "https://i.ytimg.com/vi/5JtipBXg9dI/hqdefault.jpg"
+        },
+        {
+          "id": "bEGR9mQFM-A",
+          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
+          "date": "2026-12-19T19:40:04Z",
+          "miniature": "https://i.ytimg.com/vi/bEGR9mQFM-A/hqdefault.jpg"
+        },
+        {
+          "id": "6XjP6knIe7M",
+          "titre": "JLeyri no beat (feat. AFRO JINGUÇO) - PROBLEMA SÃO AS BATUCADAS | Meka Oku AfroHouse / Kuduro Dance",
+          "date": "2026-12-19T19:20:07Z",
+          "miniature": "https://i.ytimg.com/vi/6XjP6knIe7M/hqdefault.jpg"
+        },
+        {
+          "id": "UsVXGyHHtTs",
+          "titre": "Yala Beats - Jesus Cristo | Meka Oku AfroHouse / Kuduro Choreography",
+          "date": "2026-12-19T18:55:56Z",
+          "miniature": "https://i.ytimg.com/vi/UsVXGyHHtTs/hqdefault.jpg"
+        },
+        {
+          "id": "GtFP5fpGp-E",
+          "titre": "Beni Beatz - Raiden (feat. Yala Beats) | Meka Oku AfroHouse / Kuduro Choreography",
+          "date": "2026-12-19T18:19:28Z",
+          "miniature": "https://i.ytimg.com/vi/GtFP5fpGp-E/hqdefault.jpg"
+        },
+        {
           "id": "FjkMz9RYjIo",
           "titre": "Jinguilé - Benzoo Flex, Dj Filla Carrega, Gabana Beats & GPmusik | AfroHouse & Ndombolo Choreography",
           "date": "2026-07-07T20:00:29Z",
@@ -2882,60 +2942,6 @@
           "titre": "Dj Filla Carrega - Thanos | Meka Oku AfroHouse / Kuduro Choreography",
           "date": "2026-05-08T02:14:01Z",
           "miniature": "https://i.ytimg.com/vi/ZJMDf6k9eCk/hqdefault.jpg"
-        },
-        {
-          "id": "NbGq772l0tc",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-04-29T20:09:33Z",
-          "miniature": "https://i.ytimg.com/vi/NbGq772l0tc/hqdefault.jpg"
-        },
-        {
-          "id": "1lIVm1Vjms8",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-04-23T21:52:37Z",
-          "miniature": "https://i.ytimg.com/vi/1lIVm1Vjms8/hqdefault.jpg"
-        },
-        {
-          "id": "dlBnepxjifw",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-04-14T22:05:30Z",
-          "miniature": "https://i.ytimg.com/vi/dlBnepxjifw/hqdefault.jpg"
-        },
-        {
-          "id": "7yD8O-dxMss",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-04-05T23:56:26Z",
-          "miniature": "https://i.ytimg.com/vi/7yD8O-dxMss/hqdefault.jpg"
-        },
-        {
-          "id": "YFVwIdrqXkE",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-03-24T02:38:44Z",
-          "miniature": "https://i.ytimg.com/vi/YFVwIdrqXkE/hqdefault.jpg"
-        },
-        {
-          "id": "W2iHH7yx5qE",
-          "titre": "Yala Beats - Chakra 2 | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-03-19T21:47:10Z",
-          "miniature": "https://i.ytimg.com/vi/W2iHH7yx5qE/hqdefault.jpg"
-        },
-        {
-          "id": "NEK6Qo-WBic",
-          "titre": "Yoisboy Beat - Submundo | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-03-17T18:08:44Z",
-          "miniature": "https://i.ytimg.com/vi/NEK6Qo-WBic/hqdefault.jpg"
-        },
-        {
-          "id": "g-NBkInq6O4",
-          "titre": "Muxima No Beat - Dundão | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-03-17T18:06:29Z",
-          "miniature": "https://i.ytimg.com/vi/g-NBkInq6O4/hqdefault.jpg"
-        },
-        {
-          "id": "RWGRiAWlooM",
-          "titre": "Vani Beat, Dj Filla Carrega - Me Pertuba | Meka Oku AfroHouse / Kuduro Choreography",
-          "date": "2026-03-11T05:23:44Z",
-          "miniature": "https://i.ytimg.com/vi/RWGRiAWlooM/hqdefault.jpg"
         }
       ]
     },
