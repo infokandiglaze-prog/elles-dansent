@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-24T16:34:34.626Z",
+  "maj": "2026-12-25T01:24:09.511Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -1738,6 +1738,24 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "XZd2f2y8wvo",
+          "titre": "Konpa in Two Places | Odegard & Marie",
+          "date": "2026-12-24T23:55:32Z",
+          "miniature": "https://i.ytimg.com/vi/XZd2f2y8wvo/hqdefault.jpg"
+        },
+        {
+          "id": "xJdKqKF_e_U",
+          "titre": "A Konpa Class Demo #kompa #konpa",
+          "date": "2026-12-24T23:02:49Z",
+          "miniature": "https://i.ytimg.com/vi/xJdKqKF_e_U/hqdefault.jpg"
+        },
+        {
+          "id": "PaC20N0F45w",
+          "titre": "Let Konpa Move You #kompa #konpa",
+          "date": "2026-12-24T19:04:51Z",
+          "miniature": "https://i.ytimg.com/vi/PaC20N0F45w/hqdefault.jpg"
+        },
+        {
           "id": "MoRLqMFyfTI",
           "titre": "Konpa Waistline Practice #kompa #konpa",
           "date": "2026-12-24T16:05:48Z",
@@ -1790,24 +1808,6 @@
           "titre": "Feeling the Konpa Rhythm #kompa #konpa",
           "date": "2026-12-20T19:05:06Z",
           "miniature": "https://i.ytimg.com/vi/zNkhD29xDY4/hqdefault.jpg"
-        },
-        {
-          "id": "F097lQzRXNQ",
-          "titre": "Konpa Class in Motion #kompa #konpa",
-          "date": "2026-12-20T16:03:37Z",
-          "miniature": "https://i.ytimg.com/vi/F097lQzRXNQ/hqdefault.jpg"
-        },
-        {
-          "id": "w-wyapkZ42E",
-          "titre": "Konpa Starts with the Rhythm #kompa #konpa",
-          "date": "2026-12-19T13:29:17Z",
-          "miniature": "https://i.ytimg.com/vi/w-wyapkZ42E/hqdefault.jpg"
-        },
-        {
-          "id": "6IIljdDPRgs",
-          "titre": "Konpa Practice from a Distance #kompa #konpa",
-          "date": "2026-12-19T13:17:53Z",
-          "miniature": "https://i.ytimg.com/vi/6IIljdDPRgs/hqdefault.jpg"
         }
       ]
     },
