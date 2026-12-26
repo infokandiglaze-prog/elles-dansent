@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-25T16:38:26.377Z",
+  "maj": "2026-12-26T01:15:21.100Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -1104,6 +1104,12 @@
           "miniature": "https://i.ytimg.com/vi/-OdJOstow24/hqdefault.jpg"
         },
         {
+          "id": "OV-lfKgkZ78",
+          "titre": "JAMAICA JONKONNU: What They Never Taught Us | Chriss Choreo X Priest Alex “Tata” Moore-Minott | Myal",
+          "date": "2026-12-25T18:15:13Z",
+          "miniature": "https://i.ytimg.com/vi/OV-lfKgkZ78/hqdefault.jpg"
+        },
+        {
           "id": "gmekqsfZPwU",
           "titre": "Chriss Choreo X Alex the MyalPriest — Full interview release on Christmas Day 2026",
           "date": "2026-12-23T12:28:10Z",
@@ -1162,12 +1168,6 @@
           "titre": "JUST 2 SPACES REMAINING website: www.chrisschoreo.com Email: carnivalorigins@gmail.com",
           "date": "2026-09-30T18:06:11Z",
           "miniature": "https://i.ytimg.com/vi/7u5rfy63hr8/hqdefault.jpg"
-        },
-        {
-          "id": "Hjy7KeBro2Q",
-          "titre": "Website: www.chrisschoreo.com Email: carnivalorigins@gmail.com Instagram: @carnivalorigins",
-          "date": "2026-09-24T21:56:50Z",
-          "miniature": "https://i.ytimg.com/vi/Hjy7KeBro2Q/hqdefault.jpg"
         }
       ]
     },
@@ -1738,6 +1738,18 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "wttGtXbkLv8",
+          "titre": "Konpa Close and Easy #kompa #konpa",
+          "date": "2026-12-25T23:04:48Z",
+          "miniature": "https://i.ytimg.com/vi/wttGtXbkLv8/hqdefault.jpg"
+        },
+        {
+          "id": "2wMr0uqIKPs",
+          "titre": "Konpa Arms and Waistline #kompa #konpa",
+          "date": "2026-12-25T19:03:51Z",
+          "miniature": "https://i.ytimg.com/vi/2wMr0uqIKPs/hqdefault.jpg"
+        },
+        {
           "id": "UbZdjjjpkbc",
           "titre": "Konpa Under the Lights #kompa #konpa",
           "date": "2026-12-25T16:04:55Z",
@@ -1796,18 +1808,6 @@
           "titre": "The Quiet Side of Konpa #kompa #konpa",
           "date": "2026-12-22T19:02:46Z",
           "miniature": "https://i.ytimg.com/vi/h3b_fi6hMuo/hqdefault.jpg"
-        },
-        {
-          "id": "hDB0lG58o1I",
-          "titre": "A Night of Konpa #kompa #konpa",
-          "date": "2026-12-22T16:05:56Z",
-          "miniature": "https://i.ytimg.com/vi/hDB0lG58o1I/hqdefault.jpg"
-        },
-        {
-          "id": "QiFRjdIZn2U",
-          "titre": "Konpa After Dark #kompa #konpa",
-          "date": "2026-12-20T23:03:49Z",
-          "miniature": "https://i.ytimg.com/vi/QiFRjdIZn2U/hqdefault.jpg"
         }
       ]
     },
