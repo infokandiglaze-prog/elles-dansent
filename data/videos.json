@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T00:53:14.299Z",
+  "maj": "2026-12-27T16:17:58.269Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -652,6 +652,12 @@
       "avatar": "https://yt3.ggpht.com/DuHLVn8Z_hT5tzZE2mX0ERZnDYuOg0u7TEtnAcr_1HjA7V73EYM9qbDJChTaRytMxJkIiimb=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "RYJyujWGVdw",
+          "titre": "Noel | Mei Twerk Class",
+          "date": "2026-12-27T12:08:30Z",
+          "miniature": "https://i.ytimg.com/vi/RYJyujWGVdw/hqdefault.jpg"
+        },
+        {
           "id": "qR2K_U9M7Rg",
           "titre": "Mei Twerk Class",
           "date": "2026-12-24T14:05:32Z",
@@ -716,12 +722,6 @@
           "titre": "Noel | jingle bell | Mei Twerk Class",
           "date": "2026-12-05T05:58:03Z",
           "miniature": "https://i.ytimg.com/vi/XQ8hzmtwcYs/hqdefault.jpg"
-        },
-        {
-          "id": "0Ag9dbKvwmc",
-          "titre": "Jingle Bells | Mei Twerk Class",
-          "date": "2026-12-03T04:13:25Z",
-          "miniature": "https://i.ytimg.com/vi/0Ag9dbKvwmc/hqdefault.jpg"
         }
       ]
     },
@@ -1738,6 +1738,12 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "oov3eErPbbs",
+          "titre": "Konpa in Red #kompa #konpa",
+          "date": "2026-12-27T16:01:25Z",
+          "miniature": "https://i.ytimg.com/vi/oov3eErPbbs/hqdefault.jpg"
+        },
+        {
           "id": "qa_dZEIJpC0",
           "titre": "Konpa Partner Demo #kompa #konpa",
           "date": "2026-12-26T23:03:04Z",
@@ -1802,12 +1808,6 @@
           "titre": "Konpa with Feeling #kompa #konpa",
           "date": "2026-12-23T23:05:24Z",
           "miniature": "https://i.ytimg.com/vi/VoK6PbidPVM/hqdefault.jpg"
-        },
-        {
-          "id": "ykOARGENPbo",
-          "titre": "Konpa Step by Step #kompa #konpa",
-          "date": "2026-12-23T19:06:40Z",
-          "miniature": "https://i.ytimg.com/vi/ykOARGENPbo/hqdefault.jpg"
         }
       ]
     },
