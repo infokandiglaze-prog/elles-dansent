@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-27T16:17:58.269Z",
+  "maj": "2026-12-28T01:15:38.881Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -1738,6 +1738,18 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "JvYVS-ipLkc",
+          "titre": "Dance Night Out",
+          "date": "2026-12-27T23:03:21Z",
+          "miniature": "https://i.ytimg.com/vi/JvYVS-ipLkc/hqdefault.jpg"
+        },
+        {
+          "id": "lalJHLQ7QKM",
+          "titre": "Konpa Turns in Class #kompa #konpa",
+          "date": "2026-12-27T19:02:23Z",
+          "miniature": "https://i.ytimg.com/vi/lalJHLQ7QKM/hqdefault.jpg"
+        },
+        {
           "id": "oov3eErPbbs",
           "titre": "Konpa in Red #kompa #konpa",
           "date": "2026-12-27T16:01:25Z",
@@ -1796,18 +1808,6 @@
           "titre": "Let Konpa Move You #kompa #konpa",
           "date": "2026-12-24T19:04:51Z",
           "miniature": "https://i.ytimg.com/vi/PaC20N0F45w/hqdefault.jpg"
-        },
-        {
-          "id": "MoRLqMFyfTI",
-          "titre": "Konpa Waistline Practice #kompa #konpa",
-          "date": "2026-12-24T16:05:48Z",
-          "miniature": "https://i.ytimg.com/vi/MoRLqMFyfTI/hqdefault.jpg"
-        },
-        {
-          "id": "VoK6PbidPVM",
-          "titre": "Konpa with Feeling #kompa #konpa",
-          "date": "2026-12-23T23:05:24Z",
-          "miniature": "https://i.ytimg.com/vi/VoK6PbidPVM/hqdefault.jpg"
         }
       ]
     },
