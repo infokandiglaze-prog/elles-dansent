@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-31T01:44:25.909Z",
+  "maj": "2026-12-31T17:16:53.131Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -1418,6 +1418,12 @@
       "avatar": "https://yt3.ggpht.com/OXlsPiEgTvkGRoC2XYi6D9W_ceXiARJ-0MG2SDe65JHGTnO9mL3fuxsRMPmNYYjrOFxPI58AIjw=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "F7ZzyhID5Ws",
+          "titre": "Mood 🫨 #dance #jencruzi #viral #youtubeshorts",
+          "date": "2026-12-31T15:38:47Z",
+          "miniature": "https://i.ytimg.com/vi/F7ZzyhID5Ws/hqdefault.jpg"
+        },
+        {
           "id": "hSzARJ5aoKQ",
           "titre": "Just know it's finished 😂 #dance #jencruzi #viral #youtubeshorts #trending",
           "date": "2026-12-30T10:10:03Z",
@@ -1482,12 +1488,6 @@
           "titre": "Watch and learn #dance #jencruzi #viral #youtubeshorts #dancetutorial",
           "date": "2026-12-26T11:39:53Z",
           "miniature": "https://i.ytimg.com/vi/sY6WTIqgZqk/hqdefault.jpg"
-        },
-        {
-          "id": "JhzXG-o5zjM",
-          "titre": "Who won? #dance #jencruzi #viral #amapiano #youtubeshorts",
-          "date": "2026-12-26T11:29:44Z",
-          "miniature": "https://i.ytimg.com/vi/JhzXG-o5zjM/hqdefault.jpg"
         }
       ]
     },
@@ -1738,6 +1738,12 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "dpAQXKADS4w",
+          "titre": "Konpa Gouyad in the Sunshine #kompa #konpa",
+          "date": "2026-12-31T16:04:55Z",
+          "miniature": "https://i.ytimg.com/vi/dpAQXKADS4w/hqdefault.jpg"
+        },
+        {
           "id": "Twrj1tj0zQ8",
           "titre": "Konpa Under Blue Skies #kompa #konpa",
           "date": "2026-12-30T23:02:41Z",
@@ -1802,12 +1808,6 @@
           "titre": "Konpa Turns in Class #kompa #konpa",
           "date": "2026-12-27T19:02:23Z",
           "miniature": "https://i.ytimg.com/vi/lalJHLQ7QKM/hqdefault.jpg"
-        },
-        {
-          "id": "oov3eErPbbs",
-          "titre": "Konpa in Red #kompa #konpa",
-          "date": "2026-12-27T16:01:25Z",
-          "miniature": "https://i.ytimg.com/vi/oov3eErPbbs/hqdefault.jpg"
         }
       ]
     },
