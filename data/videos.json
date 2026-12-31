@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-30T17:04:40.169Z",
+  "maj": "2026-12-31T01:44:25.909Z",
   "profs": {
     "foxy-roxy": {
       "chaineId": "UCnu27Txxn4F8nHTBrpymnTQ",
@@ -1430,12 +1430,6 @@
           "miniature": "https://i.ytimg.com/vi/EM5q5Lyz7Nc/hqdefault.jpg"
         },
         {
-          "id": "qyACgzbFbMI",
-          "titre": "Who won😂 #dance #jencruzi #viral #trending",
-          "date": "2026-12-30T09:56:30Z",
-          "miniature": "https://i.ytimg.com/vi/qyACgzbFbMI/hqdefault.jpg"
-        },
-        {
           "id": "juKOdr4PhCQ",
           "titre": "Who else can? #jencruzi #amapiano #youtubeshorts #viral",
           "date": "2026-12-30T09:45:37Z",
@@ -1488,6 +1482,12 @@
           "titre": "Watch and learn #dance #jencruzi #viral #youtubeshorts #dancetutorial",
           "date": "2026-12-26T11:39:53Z",
           "miniature": "https://i.ytimg.com/vi/sY6WTIqgZqk/hqdefault.jpg"
+        },
+        {
+          "id": "JhzXG-o5zjM",
+          "titre": "Who won? #dance #jencruzi #viral #amapiano #youtubeshorts",
+          "date": "2026-12-26T11:29:44Z",
+          "miniature": "https://i.ytimg.com/vi/JhzXG-o5zjM/hqdefault.jpg"
         }
       ]
     },
@@ -1738,6 +1738,18 @@
       "avatar": "https://yt3.ggpht.com/mR1S3in83zwpePnMjLcipIB1dwc4Bg_vClabL9rUZCt_qcXlYSE81SlvDFmvvso0SlUDys57btc=s240-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "Twrj1tj0zQ8",
+          "titre": "Konpa Under Blue Skies #kompa #konpa",
+          "date": "2026-12-30T23:02:41Z",
+          "miniature": "https://i.ytimg.com/vi/Twrj1tj0zQ8/hqdefault.jpg"
+        },
+        {
+          "id": "g20Pyt_Nas4",
+          "titre": "Konpa Waistline Low and Slow #kompa #konpa",
+          "date": "2026-12-30T19:06:18Z",
+          "miniature": "https://i.ytimg.com/vi/g20Pyt_Nas4/hqdefault.jpg"
+        },
+        {
           "id": "u2Gd7PQ_fzQ",
           "titre": "Konpa Gouyad in Orange #kompa #konpa",
           "date": "2026-12-30T16:05:03Z",
@@ -1796,18 +1808,6 @@
           "titre": "Konpa in Red #kompa #konpa",
           "date": "2026-12-27T16:01:25Z",
           "miniature": "https://i.ytimg.com/vi/oov3eErPbbs/hqdefault.jpg"
-        },
-        {
-          "id": "qa_dZEIJpC0",
-          "titre": "Konpa Partner Demo #kompa #konpa",
-          "date": "2026-12-26T23:03:04Z",
-          "miniature": "https://i.ytimg.com/vi/qa_dZEIJpC0/hqdefault.jpg"
-        },
-        {
-          "id": "ACzXsQDNHrQ",
-          "titre": "Konpa Waistline in Blue #kompa #konpa",
-          "date": "2026-12-26T19:05:58Z",
-          "miniature": "https://i.ytimg.com/vi/ACzXsQDNHrQ/hqdefault.jpg"
         }
       ]
     },
